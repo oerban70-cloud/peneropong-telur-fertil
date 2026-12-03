@@ -7,7 +7,7 @@ menahan cahaya sehingga LDR gelap dan angka ADC rendah; telur kosong
 meneruskan cahaya sehingga LDR terang dan angka ADC tinggi. Hasilnya
 tampil di LCD 16x2 I2C: FERTIL atau KOSONG, plus buzzer dan LED indikator.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://youtube.com/shorts/8dZ6FLe8GvI
 
 ## Cara kerja
 
